@@ -3,3 +3,4 @@ description: "Codex 充值与额度实测指南（2026-12）：覆盖 GPT-6.2 As
 lang: zh-CN
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
